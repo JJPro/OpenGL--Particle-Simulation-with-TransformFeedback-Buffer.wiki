@@ -6,7 +6,7 @@
 
 **Report Video Ideas**
 - [Sample report video](https://www.youtube.com/watch?v=cGB8C6IT8eE&feature=youtu.be)
-- [Itemized List](./report-ideas.md)
+- [Itemized List](./report-ideas)
 
 **Useful Resources**
 - [Formation of Flame analysis](https://www.quora.com/How-do-flames-burn-upward-while-gravity-pulls-them-down)
