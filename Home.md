@@ -1,4 +1,4 @@
-Welcome to the finalproject-jdr wiki!
+Welcome to the project wiki!
 
 # TODO: 
 - [x] init buffers and local cache
